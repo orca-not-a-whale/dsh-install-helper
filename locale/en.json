@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH install helper",
+    "description": "A small helper for installing DSH plugins (tool dsh_install_helper): backs up the profile, calls plugin_manager install, and when enabling fails with \"HMR transactions cannot be nested\", registers the package in dsh.profile.bundles and waits for the file watcher to reload. action=status checks bundles/drift/backups; install takes spec (package name or local directory); repair fixes drift; rollback takes name and removes it from bundles."
+  }
+}

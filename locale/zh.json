@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH 安装助手",
+    "description": "装 DSH 插件的小助手（工具 dsh_install_helper）：装前备份 profile，调 plugin_manager 安装；若 enable 步报「HMR transactions cannot be nested」，自动把包补登进 dsh.profile.bundles 并等文件监听重载。action=status 体检（bundles / 已装未登记的漂移 / 备份），install 传 spec（包名或本地目录），repair 修漂移，rollback 传 name 从 bundles 摘掉。"
+  }
+}

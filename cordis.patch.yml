@@ -1,0 +1,5 @@
+# dsh-install-helper：DSH 插件安装助手（Host-only，工具名 dsh_install_helper）
+- insert:
+    - id: dsh-install-helper
+      name: '@local/dsh-install-helper'
+      config: {}
